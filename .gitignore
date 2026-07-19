@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Training logs and temporary results
+runs/
+tensorboard_logs/
+wandb/
+checkpoints/
+results/
+logs/
+
+# Datasets
+data/
+datasets/
+
+# Private files
+.env
+*.env
+private/
+secrets/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Ignore everything under outputs by default
+outputs/*
+
+# Keep the four released checkpoint directories
+!outputs/u1g1_LIR/
+!outputs/u2g1_LIR/
+!outputs/u2g2_LIR/
+!outputs/u4g2_LIR/
+
+# Ignore other files in these directories
+outputs/u1g1_LIR/*
+outputs/u2g1_LIR/*
+outputs/u2g2_LIR/*
+outputs/u4g2_LIR/*
+
+# Only release best.pt
+!outputs/u1g1_LIR/best.pt
+!outputs/u2g1_LIR/best.pt
+!outputs/u2g2_LIR/best.pt
+!outputs/u4g2_LIR/best.pt
